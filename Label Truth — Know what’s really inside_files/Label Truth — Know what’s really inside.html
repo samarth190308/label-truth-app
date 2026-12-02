@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!-- saved from url=(0102)file:///C:/Users/samar/Documents/Codex/2026-12-01/i-want-to-make-an-app/outputs/label-truth/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta name="description" content="Understand the ingredients behind the claims. Label Truth checks product labels against the profile that matters to you.">
+  <title>Label Truth — Know what’s really inside</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Label Truth — Know what’s really inside_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./Label Truth — Know what’s really inside_files/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="file:///C:/Users/samar/Documents/Codex/2026-12-01/i-want-to-make-an-app/outputs/label-truth/index.html#top" aria-label="Label Truth home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>label<span class="brand-light">truth</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="file:///C:/Users/samar/Documents/Codex/2026-12-01/i-want-to-make-an-app/outputs/label-truth/index.html#how-it-works">How it works</a>
+      <a href="file:///C:/Users/samar/Documents/Codex/2026-12-01/i-want-to-make-an-app/outputs/label-truth/index.html#about-data">Our approach</a>
+    </nav>
+    <div class="privacy-note"><span class="privacy-dot"></span> Your photo stays on this device</div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A clearer look at what you buy</div>
+        <h1>Know what’s<br>really <em>inside.</em></h1>
+        <p>Snap the ingredients. Get the truth in plain language, with the things that matter to <i>you</i> in focus.</p>
+        <a class="hero-link" href="file:///C:/Users/samar/Documents/Codex/2026-12-01/i-want-to-make-an-app/outputs/label-truth/index.html#scanner">Check a label <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a product label with a truth score">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✳</div>
+        <div class="art-pack">
+          <div class="pack-top"><span>GOOD<br>THINGS</span><span class="pack-stamp">NO ADDED<br>SUGAR</span></div>
+          <div class="pack-bowl"><span class="oat oat-a"></span><span class="oat oat-b"></span><span class="oat oat-c"></span><span class="berry berry-a"></span><span class="berry berry-b"></span><span class="leaf"></span></div>
+          <div class="pack-name">OAT BITES</div><div class="pack-bottom">CRUNCHY · COCOA · 180 g</div>
+        </div>
+        <div class="art-score"><div class="mini-score"><span>TRUTH</span><strong>40</strong></div><div><b>Four high-risk matches,</b><br>in this sample.</div><span class="mini-arrow">↗</span></div>
+        <div class="art-caption">A label, read a little differently.</div>
+      </div>
+    </section>
+
+    <section class="scanner-section" id="scanner">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> A stricter look at the label</div><h2>Start with the back<br class="mobile-break"> of the pack.</h2></div>
+        <div class="step-note"><span>01</span> Upload a photo or paste the ingredients.<br>We’ll flag each match and show the deduction.</div>
+      </div>
+
+      <div class="workspace-grid">
+        <section class="input-panel panel" aria-labelledby="label-input-title">
+          <div class="panel-heading"><div><span class="step-label">LABEL SCAN</span><h3 id="label-input-title">Add a label</h3></div><span class="panel-icon">↗</span></div>
+          <div class="type-switch" role="group" aria-label="Product type">
+            <button class="type-option active" data-type="food" aria-pressed="true"><span class="type-icon">◉</span> Food &amp; drink</button>
+            <button class="type-option" data-type="skin" aria-pressed="false"><span class="type-icon">◌</span> Skincare</button>
+          </div>
+          <input id="photo-input" type="file" accept="image/*" capture="environment" hidden="">
+          <button class="upload-zone" id="upload-zone" type="button" aria-label="Choose or drop a label photo">
+            <span class="upload-photo" id="upload-photo"><span class="camera-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5h3l1.4-2h7.2l1.4 2h3A1.5 1.5 0 0 1 21.5 9v9.5A1.5 1.5 0 0 1 20 20H4a1.5 1.5 0 0 1-1.5-1.5V9A1.5 1.5 0 0 1 4 7.5Z"></path><circle cx="12" cy="13.5" r="3.5"></circle></svg></span><span class="photo-prompt">Drop a photo here or <u>browse</u></span><span class="photo-hint">A sharp, well-lit ingredient list works best</span></span>
+            <img id="photo-preview" alt="Uploaded product label" hidden="">
+          </button>
+          <div class="photo-controls"><span id="photo-status"><span class="status-dot"></span> No photo selected</span><button class="text-button" id="clear-photo" type="button" hidden="">Remove photo</button></div>
+          <button class="read-button" id="read-button" type="button"><span class="read-icon">✳</span> Read label from photo <span class="button-arrow">↗</span></button>
+          <div class="or-divider"><span></span> or paste ingredients <span></span></div>
+          <label class="field-label" for="ingredients">INGREDIENTS LIST</label>
+          <textarea id="ingredients" rows="4" spellcheck="false">Whole oats (38%), palm oil, maida, added sugar, maltodextrin, cocoa powder, sea salt.</textarea>
+          <div class="textarea-meta"><span>Review and correct OCR text before analysing.</span><span id="char-count">85 chars</span></div>
+          <label class="field-label product-name-label" for="product-name">PRODUCT NAME <span class="optional">OPTIONAL · FOR ALTERNATIVES</span></label>
+          <input id="product-name" class="text-input" type="text" value="Oat bites" placeholder="e.g. cocoa oat bites">
+          <label class="field-label claim-input-label" for="claim-text">FRONT OF PACK CLAIM <span class="optional">OPTIONAL · FOR A CLAIM CHECK</span></label>
+          <input id="claim-text" class="text-input" type="text" value="Zero added sugar" placeholder="e.g. zero added sugar">
+          <div id="active-profile-label" class="active-profile-label">CHECKING · LOW SUGAR</div>
+          <button class="analyze-button" id="analyze-button" type="button"><span>Check this label</span><span class="button-arrow">→</span></button>
+          <p class="local-note"><span>◈</span> Photo text is read in your browser. The image is not uploaded.</p>
+        </section>
+
+        <section class="results-panel" aria-labelledby="results-title" aria-live="polite">
+          <div class="result-topline"><span class="step-label">YOUR LABEL CHECK</span><span id="result-kind" class="result-kind">FOOD &amp; DRINK</span></div>
+          <div id="analysis-error" class="analysis-error" role="alert" hidden=""></div>
+          <div class="score-card panel">
+            <div class="score-ring" id="score-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring-track" cx="60" cy="60" r="51"></circle><circle id="score-arc" class="ring-value" cx="60" cy="60" r="51" style="stroke-dashoffset: 192.264; stroke: rgb(209, 120, 91);"></circle></svg><div class="score-number"><strong id="score-value">40</strong><span>TRUTH SCORE</span></div></div>
+            <div class="score-copy"><div class="score-kicker" id="score-kicker"><span class="score-dot" style="background:#d1785b"></span>Many strict-rule matches</div><h3 id="results-title">A lot to<br><em>think about.</em></h3><p id="score-description">Food rubric: 4 high-risk (−15 each), 0 moderate-risk (−5 each). Review the red flags below.</p></div>
+            <div class="score-index">01 <span>/</span> 03</div>
+          </div>
+          <div class="result-section-title"><div><span class="section-count">01</span><h3>On your radar</h3></div><span class="result-caption">Strict score + profile flags</span></div>
+          <div id="flags-list" class="flags-list"><article class="flag-card"><span class="flag-icon red">!</span><div class="flag-text"><h4>Palm oil</h4><p>Palm oil is on the strict high-risk list selected for this prototype.</p></div><span class="flag-tag red">HIGH RISK · −15</span></article><article class="flag-card"><span class="flag-icon red">!</span><div class="flag-text"><h4>Maida / refined wheat flour</h4><p>Refined wheat flour is on the strict high-risk list selected for this prototype.</p></div><span class="flag-tag red">HIGH RISK · −15</span></article><article class="flag-card"><span class="flag-icon red">!</span><div class="flag-text"><h4>Added sweetener: added sugar</h4><p>Added sugars and syrups are on the strict high-risk list. Check the nutrition panel and serving size too.</p></div><span class="flag-tag red">HIGH RISK · −15</span></article><article class="flag-card"><span class="flag-icon red">!</span><div class="flag-text"><h4>Maltodextrin</h4><p>Maltodextrin is a fast-digesting carbohydrate and is on the strict high-risk list.</p></div><span class="flag-tag red">HIGH RISK · −15</span></article></div>
+          <div class="claim-card panel">
+            <div class="claim-head"><span class="claim-mark">≠</span><div><span class="step-label">FRONT OF PACK / BACK OF PACK</span><h3>Marketing vs. reality</h3></div><span class="claim-star">✳</span></div>
+            <div id="claim-content" class="claim-content"><span class="claim-pill">WORTH A CLOSER LOOK</span><div class="claim-receipt"><strong>“Maltodextrin”</strong> appears on the back.<br>A sugar-containing sweetener also appears in the ingredients. Check the nutrition panel and local rules for how this claim is defined.</div></div>
+          </div>
+          <div class="alternatives-card panel">
+            <div class="alternatives-head"><div><span class="step-label">A BETTER NEXT PICK</span><h3>Try this instead</h3></div><span class="alt-count">02 picks</span></div>
+            <div class="alternatives-intro" id="alternatives-intro">Simple alternatives to compare. Check each nutrition panel and ingredient list.</div>
+            <div id="alternatives-list" class="alternatives-list"><div class="alternative"><b>Plain popcorn</b><span>No sweet coating</span></div><div class="alternative"><b>Roasted chickpeas</b><span>Compare sugar per serving</span></div></div>
+            <button class="find-alternatives" id="find-alternatives" type="button"><span>Find products in Open Food Facts</span><span>↗</span></button>
+            <div id="off-status" class="off-status">Ratings and ingredient data are community-submitted. Check each product label.</div>
+          </div>
+          <div class="result-footnote"><span class="footnote-icon">i</span><span>Skincare follows the attached tier guide: −20 per Tier 1, −10 per Tier 2, −5 per Tier 3, plus −5 when Tier 1 or 2 appears in the first five ingredients. Paraben/sulfate-free and acne-prone caps are enabled by default (40 and 45). Food scoring is unchanged.</span></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="how-header"><div class="eyebrow"><span class="eyebrow-line"></span> Less decoding, more deciding</div><h2>Three small steps.<br><em>A clearer choice.</em></h2></div>
+      <div class="how-steps">
+        <article class="how-step"><div class="how-number">01<span> / 03</span></div><div class="how-symbol symbol-scan">⌗</div><h3>Show us the label</h3><p>Snap or upload the ingredients list. Label text is read right in your browser, and you can fix anything it misses.</p></article>
+        <article class="how-step"><div class="how-number">02<span> / 03</span></div><div class="how-symbol symbol-profile">◉</div><h3>See the strict score</h3><p>Food starts with a low-sugar check; skincare starts with an acne-prone skin check. Each matched ingredient shows its deduction.</p></article>
+        <article class="how-step"><div class="how-number">03<span> / 03</span></div><div class="how-symbol symbol-pick">↗</div><h3>Make your call</h3><p>Get a simple score, specific flags, a claim check, and a couple of next-pick ideas.</p></article>
+      </div>
+    </section>
+
+    <section class="data-section" id="about-data"><div><div class="eyebrow"><span class="eyebrow-line"></span> Helpful context, not a verdict</div><h2>Truth takes<br><em>a little context.</em></h2></div><div class="data-copy"><p>The score is a quick guide based on the ingredient text and profiles you select. It isn’t a medical or regulatory assessment. Open Food Facts can add product details like Nutri-Score and NOVA, when available.</p><p>Database entries are community-submitted and may be incomplete. For allergies, medical conditions, or a specific product claim, check the full package and local guidance.</p><a href="https://world.openfoodfacts.org/" target="_blank" rel="noreferrer">Explore Open Food Facts <span>↗</span></a></div></section>
+    <footer class="footer"><a class="brand" href="file:///C:/Users/samar/Documents/Codex/2026-12-01/i-want-to-make-an-app/outputs/label-truth/index.html#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>label<span class="brand-light">truth</span></span></a><span>More informed, one label at a time.</span><a href="file:///C:/Users/samar/Documents/Codex/2026-12-01/i-want-to-make-an-app/outputs/label-truth/index.html#top">Back to top ↑</a></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./Label Truth — Know what’s really inside_files/app.js"></script>
+
+
+</body></html>
