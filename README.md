@@ -3,7 +3,7 @@
 **Label-Truth** is a responsive web application that audits packaged food and skincare ingredient labels directly from product photos. It extracts ingredient text in the browser, flags hidden sugars, sulfates, parabens, and comedogenic additives, and calculates a transparent **0–100 Truth Score** with healthier alternatives.
 
 🔗 **Live App:** https://tangerine-hummingbird-5a83f2.netlify.app/   
-🎥 **Demo & LinkedIn Post:** [PASTE YOUR LINKEDIN POST LINK HERE]   
+🎥 **Demo & LinkedIn Post: https://www.linkedin.com/posts/samarth-naik-7a7104435_vibecoding-appdevelopment-github-ugcPost-7536036614028926976-crKZ/ 
 📂 **Source Code:** Located inside the [`/label-truth`](./label-truth) directory.
 
 ---
