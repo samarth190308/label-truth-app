@@ -6,3 +6,5 @@
 
 .analysis-error{background:#f9e6df;border:1px solid #e8b6a4;color:#883e2b;border-radius:5px;padding:12px 14px;font-size:16px;line-height:1.5}.analysis-error[hidden]{display:none}.score-ring.no-score .ring-value{stroke:#cbd0c7;stroke-dashoffset:320.44}
 .active-profile-label{display:inline-flex;align-items:center;background:#edf3e9;border-left:3px solid #70936f;border-radius:3px;color:#426348;margin:14px 0 0;padding:9px 12px;font:600 15px/1.4 var(--mono);letter-spacing:.04em;max-width:100%;white-space:normal}
+.footer-note{max-width:1240px;margin:0 auto;padding:12px 38px 28px;border-top:1px solid var(--line);text-align:center;font-size:12px;line-height:1.5;color:#8b958c}
+@media(max-width:680px){.footer-note{padding:12px 20px 24px}}
